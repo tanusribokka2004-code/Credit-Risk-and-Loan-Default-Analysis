@@ -106,8 +106,17 @@ Developed a multi-page dashboard with the following sections:
 Credit-Risk-Analysis/
 │
 ├── data/
+│   └── credit_risk_cleaned.csv
 │
 ├── notebook/
+│   └── Credit_Risk_Analysis.ipynb
+│
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── loan_risk_analysis.png
+│   ├── borrower_analysis.png
+│   ├── credit_risk_insights.png
+│   └── data_explorer.png
 │
 ├── app.py
 │
@@ -166,4 +175,5 @@ http://localhost:8501
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-[GitHub Profile](https://github.com/tanusribokka2004-code)
+- [GitHub Profile](https://github.com/tanus ribokka2004-code)
+- [LinkedIn Profile](https://www.linkedin.com/in/tanusri-bokka-777624250/)
