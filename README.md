@@ -4,9 +4,9 @@
 
 This project focuses on analyzing borrower and loan characteristics to identify patterns associated with loan defaults and understand potential credit risk across different borrower segments.
 
-Using Python, I performed data cleaning, exploratory data analysis (EDA), risk segmentation, and visualization. I also developed an interactive **Streamlit dashboard** that allows users to explore loan portfolio characteristics and default patterns through dynamic filters and visualizations.
+Using Python, I performed data cleaning, exploratory data analysis (EDA), risk analysis, and data visualization. I also developed an interactive **Streamlit dashboard** that allows users to explore loan portfolio characteristics and default patterns through dynamic filters and visualizations.
 
-The analysis uses a publicly available **Credit Risk Dataset from Kaggle** and is intended for exploratory and educational purposes.
+The project uses a publicly available Credit Risk Dataset from Kaggle for educational and analytical purposes.
 
 ## Objectives
 
@@ -15,7 +15,7 @@ The analysis uses a publicly available **Credit Risk Dataset from Kaggle** and i
 - Identify relationships between income, loan amount, interest rate, and default status.
 - Explore the impact of credit history and previous defaults.
 - Segment borrowers using selected risk indicators.
-- Build an interactive dashboard for exploring credit risk patterns.
+- Develop an interactive dashboard to explore credit risk patterns.
 
 ## Tools & Technologies
 
@@ -28,7 +28,6 @@ The analysis uses a publicly available **Credit Risk Dataset from Kaggle** and i
 | Seaborn | Statistical visualization |
 | Plotly | Interactive visualizations |
 | Streamlit | Interactive dashboard |
-| Excel | Analytical summaries and reporting |
 | Jupyter Notebook | Exploratory data analysis |
 
 ## Dataset
@@ -37,7 +36,7 @@ The analysis uses a publicly available **Credit Risk Dataset from Kaggle** and i
 
 The dataset contains borrower information, loan details, and loan repayment status.
 
-Key columns include:
+### Important Columns
 
 - `person_age` – Borrower's age
 - `person_income` – Annual income
@@ -52,7 +51,8 @@ Key columns include:
 - `cb_person_default_on_file` – Previous default history
 - `cb_person_cred_hist_length` – Credit history length
 
-**Target variable:**
+### Target Variable
+
 - `loan_status = 1`: Default
 - `loan_status = 0`: Non-default
 
@@ -100,46 +100,17 @@ Developed a multi-page dashboard with the following sections:
 | Credit Risk Insights | Risk segmentation and credit history analysis |
 | Data Explorer | Filtered records, data preview, and CSV export |
 
-### 6. Reporting
-- Exported analytical summaries into an Excel workbook.
-- Included category-wise and risk-segment analysis.
-- Enabled filtered data exploration and CSV downloads through the dashboard.
-
-## Dashboard Preview
-
-Add screenshots of your Streamlit dashboard here after uploading them to your repository.
-
-For example:
-
-```markdown
-![Executive Overview](screenshots/executive_overview.png)
-
-![Loan Risk Analysis](screenshots/loan_risk_analysis.png)
-
-![Borrower Analysis](screenshots/borrower_analysis.png)
-```
-
 ## Project Structure
 
 ```text
-Credit_Risk_Analysis/
+Credit-Risk-Analysis/
 │
 ├── data/
-│   └── credit_risk_cleaned.csv
 │
-├── notebooks/
-│   └── Credit_Risk_Analysis.ipynb
-│
-├── reports/
-│   └── Credit_Risk_Analysis_Report.xlsx
-│
-├── screenshots/
-│   ├── executive_overview.png
-│   ├── loan_risk_analysis.png
-│   └── borrower_analysis.png
+├── notebook/
 │
 ├── app.py
-├── requirements.txt
+│
 └── README.md
 ```
 
@@ -148,21 +119,19 @@ Credit_Risk_Analysis/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tanusri-bokka2004-code/Credit-Risk-Analysis.git
+git clone https://github.com/tanusribokka2004-code/Credit-Risk-Analysis.git
 ```
 
-Replace the repository URL above if your actual GitHub username or repository name differs.
-
-### 2. Navigate to the Project Folder
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Credit-Risk-Analysis
 ```
 
-### 3. Install Dependencies
+### 3. Install Required Libraries
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy matplotlib seaborn plotly streamlit openpyxl
 ```
 
 ### 4. Run the Streamlit Dashboard
@@ -171,7 +140,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The dashboard should open in your browser at:
+The dashboard will be available at:
 
 ```text
 http://localhost:8501
@@ -180,16 +149,16 @@ http://localhost:8501
 ## Key Deliverables
 
 - Cleaned credit risk dataset
-- Python exploratory data analysis notebook
+- Python-based exploratory data analysis
 - Interactive Streamlit dashboard
-- Excel analytical report
 - Borrower risk segmentation
+- Data visualizations and analytical insights
 
 ## Limitations
 
 - This project uses a publicly available Kaggle dataset, not real customer data from a financial institution.
 - Risk segments are based on exploratory business rules and are not outputs of a trained or validated credit-scoring model.
-- The analysis identifies patterns in the available dataset and should not be treated as a production credit approval or lending decision system.
+- The analysis is intended for educational and exploratory purposes and should not be used as a production credit approval system.
 
 ## Author
 
@@ -197,4 +166,4 @@ http://localhost:8501
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-[GitHub](https://github.com/tanus ribokka2004-code)  
+[GitHub Profile](https://github.com/tanusribokka2004-code)
